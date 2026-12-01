@@ -1,0 +1,2 @@
+Leanred Today about Strings in embedded c and how to declare them 
+=> and how to print strigs and how to use scanf on string to take characters. strings are exactly as array just they have null character in last and and they only stores characters in contigious memory block and also learned about gets ,puts,fgets fuctions.
